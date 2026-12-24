@@ -13,6 +13,15 @@ app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 
 
+// Preview deployments should never compete with the production portfolio in search.
+app.use((req, res, next) => {
+  if (process.env.VERCEL_ENV === 'preview') res.setHeader('X-Robots-Tag', 'noindex');
+  next();
+});
+
+// Consolidate the legacy index.html URL with the canonical homepage.
+app.get('/index.html', (req, res) => res.redirect(301, '/'));
+
 // Serve static files
 app.use(express.static(path.join(__dirname, 'public')));
 
@@ -36,7 +45,7 @@ app.post('/contact', (req, res) => {
 
   const mailOptions = {
     from: email,
-    to: process.env.SMPT_SENT_MAIL_TO, // Your email to receive the responses
+    to: 'anmolsharma1441@gmail.com', // Updated portfolio contact inbox
     subject: `Portfolio New contact form submission: ${subject}`,
     text: `You have received a new message from ${name} (${email}):\n\n${message}`,
   };
@@ -53,6 +62,7 @@ app.post('/contact', (req, res) => {
 });
 
 app.get('/success', (req, res) => {
+  res.setHeader('X-Robots-Tag', 'noindex');
   res.send('We will contact you soon');
 });
 app.get("/*",(req,res)=>{
