@@ -1,4 +1,4 @@
-# TechieAnmol — Anmol Sharma's portfolio
+# Anmol Sharma — Developer Portfolio
 
 A Rails-first full stack developer portfolio featuring professional SaaS and CRM work, independent projects, technical skills, experience, and an existing contact form.
 
@@ -25,11 +25,18 @@ The contact form uses these existing server environment variable names (includin
 ```env
 SMPT_MAIL=your-sender-email
 SMPT_PASSWORD=your-email-app-password
-SMPT_SENT_MAIL_TO=your-recipient-email
 ```
 
-Keep these credentials in local environment variables or your deployment provider's secret settings. Never commit them. The portfolio works without SMTP credentials, but sending a message requires valid settings. The frontend is served from `public/`; the existing Vercel configuration routes requests through `server.js`.
+Keep these credentials in local environment variables or your deployment provider's secret settings. Never commit them. The portfolio works without SMTP credentials, but sending a message requires valid settings. The contact form delivers to anmolsharma1441@gmail.com. The frontend is served from `public/`; the existing Vercel configuration routes requests through `server.js`.
+
+## SEO and discovery
+
+- The canonical production URL is configured as `https://anmol-sharma.vercel.app/`.
+- The homepage exposes server-readable title, description, Open Graph/Twitter Card, and Schema.org WebSite, ProfilePage and Person data.
+- `/robots.txt` and `/sitemap.xml` exist at the site root. The sitemap lists only the canonical homepage.
+- Vercel previews are marked noindex; `/index.html` redirects to `/`, and the contact success page is noindex.
+- If the production domain changes, update the canonical, social image URLs, JSON-LD identifiers, robots.txt and sitemap together. After production deployment, verify ownership in Google Search Console, submit the sitemap and use URL Inspection for the homepage. Search engine indexing and rankings are not guaranteed.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anmolsharma2704/) · [GitHub](https://github.com/anmolsharma2704) · [Email](mailto:2704anmolsharma@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/anmolsharma2704/) · [GitHub](https://github.com/anmolsharma2704) · [Email](mailto:anmolsharma1441@gmail.com)
