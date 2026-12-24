@@ -109,10 +109,25 @@ h2 span{color:var(--muted)}
 .timeline p,.timeline ul{font-size:14px;color:var(--muted);line-height:1.8;margin:0}.timeline ul{padding-left:19px;margin-top:10px}
 .badge{font-size:11px;padding:3px 9px;background:#43bf7730;color:#66dc97;border:1px solid #58a77b66;border-radius:25px;font-weight:700}
 html[data-theme="light"] .badge{color:#216e3f}
-.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.skills-grid article{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.skill-icon{display:grid;place-items:center;background:var(--raised);border:1px solid var(--line);border-radius:10px;width:38px;height:38px;color:var(--accent);font-size:20px;margin-bottom:14px}
-.skills-grid h3{font-size:19px;margin-bottom:14px}.skills-grid .stack{margin:0}
+/* Tech stack: individual technology marks, legible labels and equal-size tiles. */
+.skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.skills-grid .skill-card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;transition:border-color .2s,box-shadow .2s}
+.skills-grid .skill-card:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.skill-card-heading{display:flex;align-items:center;gap:11px;margin-bottom:17px}
+.skill-card-heading>div{min-width:0}
+.skill-icon{display:grid;flex:0 0 38px;place-items:center;background:var(--raised);border:1px solid var(--line);border-radius:11px;width:38px;height:38px;color:var(--accent)}
+.skills-grid .skill-card h3{font-size:18px;line-height:1.25;margin:0 0 3px;letter-spacing:-.03em}
+.skill-card-heading p{font-size:11px;line-height:1.35;color:var(--muted);margin:0}
+.skill-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.skill-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:83px;padding:10px 4px 8px;border-radius:10px;border:1px solid var(--line);background:var(--raised);gap:7px;transition:background .18s,border-color .18s,transform .18s}
+.skill-tile:hover{background:var(--surface);border-color:var(--subtle);transform:translateY(-2px)}
+.skill-logo{display:grid;place-items:center;width:31px;height:30px;color:var(--skill-color,var(--ink));line-height:0}
+.skill-logo-svg{display:block;width:27px;height:27px;max-width:100%}
+.skill-label{font-size:11px;line-height:1.25;font-weight:650;text-align:center;color:var(--ink);overflow-wrap:anywhere}
+.skill-tile-primary{border-color:color-mix(in srgb,var(--accent) 42%,var(--line));background:color-mix(in srgb,var(--accent) 8%,var(--raised))}
+html[data-theme="light"] .skill-logo{filter:brightness(.75) saturate(1.1)}
+@media(max-width:490px){.skill-list{grid-template-columns:repeat(3,minmax(0,1fr))}.skills-grid .skill-card{padding:15px}.skill-tile{min-height:80px}}
+@media(prefers-reduced-motion:reduce){.skill-tile,.skills-grid .skill-card{transition:none}.skill-tile:hover{transform:none}}
 .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.services-grid>div{border-top:1px solid var(--line);padding:20px 13px 0 0}
 .services-grid span{font-size:12px;font-weight:800;color:var(--accent)}.services-grid h3{margin-top:7px}.services-grid p{font-size:14px;color:var(--muted);line-height:1.7;margin:8px 0 0}
 .contact-section{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding-block:90px;margin-top:10px}
@@ -148,3 +163,6 @@ html:not([data-motion]) .menu-toggle,html:not([data-motion]) .nav-controls{displ
 .commerce-stage{background:#fff3e5;color:#583b3b;gap:6px;padding:15px 11px}.commerce-stage span{font-size:11px;font-weight:900;color:#96633f}.commerce-stage small{color:#735a60}.commerce-diagram>b{color:#ffd3ad;font-size:21px;flex-shrink:0}
 .visual-caption{align-self:flex-end;color:#f1e9edcc;font-size:10px;line-height:1.25}
 @media(max-width:760px){.private-preview{padding:14px!important;gap:6px}.diagram-system,.commerce-stage{padding:10px 8px;gap:4px}.diagram-system strong,.commerce-stage strong{font-size:12px}.diagram-system small,.commerce-stage small{font-size:10px}.system-icon{width:25px;height:25px;font-size:15px}.preview-label{font-size:8px;letter-spacing:.06em}.preview-label>span{font-size:8px;padding:3px 6px}.visual-caption{font-size:9px}.diagram-bridge strong{font-size:26px}.diagram-bridge small{font-size:8px}.commerce-diagram{gap:5px}.commerce-diagram>b{font-size:16px}}
+
+/* Keep the full personal name and all navigation controls available on narrow phones. */
+@media(max-width:360px){.site-header .wrap{width:calc(100% - 24px)}.nav-row{gap:4px}.site-header .brand{font-size:13px;gap:5px;letter-spacing:-.4px}.site-header .brand-mark{width:28px;height:28px;font-size:17px}.nav-controls{gap:4px}.nav-controls .utility{padding:6px;font-size:10px}.nav-controls .icon-button{width:28px;font-size:16px}}
