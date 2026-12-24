@@ -1,216 +1,87 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Anmol Sharma - TechieAnmol | Full-Stack Developer Portfolio</title>
-    
-        <!-- Favicon -->
-        <link rel="icon" href="images/TechieAnmolLogo.png" type="image/png">
-    
-        <!-- SEO Meta Tags -->
-        <meta name="description" content="Anmol Sharma - A passionate Full-Stack Developer specializing in MERN, Ruby on Rails, and cloud technologies. Explore my projects and expertise.">
-        <meta name="keywords" content="Anmol Sharma, TechieAnmol, Full-Stack Developer, Web Developer, MERN, Ruby on Rails, React, Node.js, PostgreSQL, MongoDB, AWS, Docker">
-        <meta name="author" content="Anmol Sharma">
-        <meta name="robots" content="index, follow">
-    
-        <!-- Open Graph Meta Tags (For Social Media) -->
-        <meta property="og:title" content="Anmol Sharma - TechieAnmol | Full-Stack Developer Portfolio">
-        <meta property="og:description" content="Explore Anmol Sharma's portfolio showcasing expertise in web development, cloud computing, and modern web technologies.">
-        <meta property="og:image" content="https://anmol-sharma.vercel.app/images/TechieAnmolLogo.png">
-        <meta property="og:url" content="https://anmol-sharma.vercel.app">
-        <meta property="og:type" content="website">
-        <meta property="og:site_name" content="TechieAnmol">
-        
-        <!-- Twitter Card Meta Tags -->
-        <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:title" content="Anmol Sharma - TechieAnmol | Full-Stack Developer Portfolio">
-        <meta name="twitter:description" content="Explore my portfolio showcasing web development skills, projects, and expertise in modern technologies.">
-        <meta name="twitter:image" content="https://anmol-sharma.vercel.app/images/TechieAnmolLogo.png">
-        <meta name="twitter:url" content="https://anmol-sharma.vercel.app">
-        
-        <!-- Stylesheet -->
-        <link rel="stylesheet" href="/css/style.css">
-        
-        <!-- FontAwesome Icons -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    </head>
-    
-
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anmol Sharma | Ruby on Rails & Full Stack Developer</title>
+  <meta name="description" content="Anmol Sharma is a full stack developer in Jodhpur, India, working with Ruby on Rails, Vue.js, PostgreSQL, GraphQL, Salesforce and MERN. Explore his professional and independent projects.">
+  <meta name="author" content="Anmol Sharma">
+  <meta name="theme-color" content="#101117">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anmol Sharma — Full Stack Developer">
+  <meta property="og:description" content="Rails-first developer. Production web applications, clean APIs, and thoughtful interfaces.">
+  <meta property="og:image" content="https://anmol-sharma.vercel.app/images/TechieAnmolLogo.png">
+  <meta property="og:url" content="https://anmol-sharma.vercel.app/">
+  <link rel="canonical" href="https://anmol-sharma.vercel.app/">
+  <link rel="icon" href="/images/TechieAnmolLogo.png" type="image/png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/script.js" defer></script>
+</head>
 <body>
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-        <div class="pre-loader">
-            <i class="fas fa-spinner loader"></i>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="TechieAnmol home"><span class="brand-mark">A<span>.</span></span><span>techie<span class="brand-accent">anmol</span></span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#portfolio">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button type="button" class="utility" id="motion-toggle" aria-pressed="false" aria-label="Turn animations off">Motion <span id="motion-state">on</span></button>
+        <button type="button" class="utility icon-button" id="theme-toggle" aria-label="Switch to light theme">☀</button>
+        <button type="button" class="utility menu-toggle" id="menu-toggle" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="about">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse" aria-hidden="true"></span> SOFTWARE DEVELOPER <span class="separator">/</span> JODHPUR, INDIA</div>
+        <h1>Building software<br>with <span class="accent">purpose.</span></h1>
+        <p class="hero-name">Hi, I'm <strong>Anmol Sharma.</strong></p>
+        <p class="hero-description">Full stack developer focused on Ruby on Rails, PostgreSQL and modern JavaScript. I build production applications, reliable APIs and interfaces that make complex workflows easier.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#portfolio">Explore my work <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a></div>
+        <div class="hero-links"><a href="https://github.com/anmolsharma2704" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/anmolsharma2704/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:2704anmolsharma@gmail.com?subject=Resume%20request">Request résumé ↗</a></div>
+      </div>
+      <div class="hero-visual" id="hero-visual" aria-hidden="true">
+        <div class="hero-glow"></div><div class="terminal" id="terminal">
+          <div class="terminal-bar"><span class="dots"><i></i><i></i><i></i></span><span>anmol.rb</span><span>RB</span></div>
+          <div class="terminal-body"><div class="line-number">01<br>02<br>03<br>04<br>05<br>06<br>07<br>08<br>09</div><pre><span class="code-muted"># developer.rb</span>
+<span class="code-keyword">class</span> <span class="code-type">Developer</span>
+  <span class="code-keyword">def</span> <span class="code-fn">initialize</span>
+    @name = <span class="code-str">"Anmol Sharma"</span>
+    @stack = <span class="code-str">%w[Rails Vue PostgreSQL]</span>
+    @focus = <span class="code-str">"Build. Improve. Ship."</span>
+  <span class="code-keyword">end</span>
+<span class="code-keyword">end</span>
+<span class="code-muted"># Always learning.</span></pre></div>
+          <div class="terminal-footer"><span><b>●</b> Ruby on Rails</span><span>UTF-8  ·  main</span></div>
         </div>
-        <button class="day"><i class="fas fa-sun"></i></button>
-        <button class="night"> <i class="fas fa-moon"></i></button>
-    <header>
-        
-        <nav class="navbar">
-            <a href="index.html">
-                <img src="TechieAnmolLogo.png" height="40px" class="logo" alt="TechieAnmol">
-            </a>
-            
-            <ul class="nav">
-                <li><a class="nav-btn1 active" href="#about">About</a></li>
-                <li><a class="nav-btn2" href="#skills">Skills</a></li>
-                <li><a class="nav-btn3" href="#portfolio">Portfolio</a></li>
-                <li><a class="nav-btn4" href="#services">Services</a></li>
-                <li><a class="nav-btn5" href="#contact">Contact</a></li>
-            </ul>
-            <i class="ham-btn fas fa-bars"></i>
-        </nav>
-        <div class="row sec-dis">
-        <div class="heading">
-            <h3>I'm</h3>
-            <h1>Anmol <span>Sharma</span>.</h1>
-            <h4>Web Developer</h4>
-            <p>Hello, I am a full stack developer, designer and creative person. I have experience in  real client project designing and building web applications.</p>
-            <button class="btn conbtn">Hire Me</button>
-            <br/>
-            <br/>
-            <br/>
-            <button class="btn conbtn"><a href="https://drive.google.com/uc?export=download&id=19pzhvr-Vg0e_a2JCe_dg3t1_bufpKGq4
-                ">My Resume</a></button>
-            
-        </div>
-        </div>
-        <div class="effects">
-            <span></span>
-            <span></span>
-        </div>
-        <section class="section skills">
-            <h1 class="section-title">Expertise</h1>
-            <p class="section-desc">I have substantial experience in the following technologies and continuously enhance my skills.</p>
-            <div class="skill-container">
-                <div class="skill">
-                    <i class="fas fa-laptop-code"></i>
-                    <h1>Full-Stack Development (MERN & Rails)</h1>
-                    <p>I build scalable full-stack applications using modern technologies.</p>
-                    <h3>Technologies I use</h3>
-                    <p>MongoDB, Express.js, React.js, Node.js, Ruby on Rails, PostgreSQL</p>
-                    <h3>Dev Tools</h3>
-                    <p>VS Code, Git, GitHub, Postman, MongoDB Compass, Docker</p>
-                </div>
-                <div class="skill">
-                    <i class="fas fa-code"></i>
-                    <h1>Frontend Development</h1>
-                    <p>Creating clean, responsive, and user-friendly interfaces.</p>
-                    <h3>Languages and Technologies</h3>
-                    <p>React.js, Next.js, Tailwind CSS, JavaScript, HTML, CSS</p>
-                    <h3>Libraries & Frameworks</h3>
-                    <p>ShadCN, Bootstrap, Redux</p>
-                </div>
-                <div class="skill">
-                    <i class="fas fa-code-branch"></i>
-                    <h1>Backend Development</h1>
-                    <p>Building robust and scalable server-side applications.</p>
-                    <h3>Technologies</h3>
-                    <p>Node.js, Express.js, Ruby on Rails, PostgreSQL, MongoDB</p>
-                    <h3>API Development</h3>
-                    <p>RESTful APIs, GraphQL, Authentication, WebSockets</p>
-                </div>
-                <div class="skill">
-                    <i class="fas fa-cogs"></i>
-                    <h1>DevOps & Cloud</h1>
-                    <p>Ensuring seamless deployment and infrastructure management.</p>
-                    <h3>Tools & Platforms</h3>
-                    <p>Docker, AWS, CI/CD Pipelines, Linux, Nginx</p>
-                </div>
-                <div class="skill">
-                    <i class="fas fa-coffee"></i>
-                    <h1>Programming Languages</h1>
-                    <p>Proficient in multiple programming languages.</p>
-                    <h3>Languages</h3>
-                    <p>Java, Python, JavaScript, Ruby</p>
-                </div>
-            </div>
-        </section>
-        
-        <section class="section portfolios">
-            <h1 class="section-title">Portfolio</h1>
-            <p class="section-desc">Here are a few projects I've worked on. Want to see more? <a href="mailto:2704anmolsharma@gmail.com">Email me</a>.</p>
-            <div class="portfolio-container">
-                <div class="portfolio">
-                    <div class="img">
-                        <p class="portfolio-desc">Built a full-stack news application "News Day Rajasthan" using the MERN stack, featuring real-time updates, user authentication, and an intuitive UI.</p>
-                        <a href="https://www.newsdayrajasthan.in/" target="_blank">
-                            <button class="btn">View Website &#x0003E;</button>
-                        </a>
-                    </div>
-                </div>
-                <div class="portfolio">
-                    <div class="img pi1">
-                        <p class="portfolio-desc">Developed a web application for Shree Event, showcasing projects and services with an integrated contact page.</p>
-                        <a href="https://shree-event.netlify.app/" target="_blank">
-                            <button class="btn">View Website &#x0003E;</button>
-                        </a>
-                    </div>
-                </div>
-                <div class="portfolio">
-                    <div class="img pi2">
-                        <p class="portfolio-desc">Developed a Java-based member management system for Vivekananda Kendra Kanyakumari, featuring customizable settings and secure storage.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section class="section services">
-            <h1 class="section-title">Services</h1>
-            <p class="section-desc">I design and develop efficient web applications across various industries.</p>
-            <div class="services-container">
-                <div class="service">
-                    <i class="fas fa-fast-forward"></i>
-                    <h1>Fast</h1>
-                    <p>Optimized for performance with minimal load times.</p>
-                </div>
-                <div class="service">
-                    <i class="fas fa-mobile-alt"></i>
-                    <h1>Responsive</h1>
-                    <p>Fully responsive layouts for seamless experiences on all devices.</p>
-                </div>
-                <div class="service">
-                    <i class="fas fa-lightbulb"></i>
-                    <h1>Intuitive</h1>
-                    <p>User-friendly and aesthetically pleasing UI/UX designs.</p>
-                </div>
-                <div class="service">
-                    <i class="fas fa-rocket"></i>
-                    <h1>Dynamic</h1>
-                    <p>Engaging and interactive websites with modern animations.</p>
-                </div>
-                <div class="service">
-                    <i class="fas fa-clock"></i>
-                    <h1>On Time</h1>
-                    <p>Timely project delivery with high-quality standards.</p>
-                </div>
-                <div class="service">
-                    <i class="fas fa-layer-group"></i>
-                    <h1>Full-Stack</h1>
-                    <p>End-to-end development, from frontend to backend.</p>
-                </div>
-            </div>
-        </section>
-        
-        <section class="section contact ">
-            <h1 class="section-title">Contact</h1>
-            <p class="section-desc">Have a question or want to work together? Contact me now or send a email <a href="mailto:anmolsharma1441@gmail.com">here</a>.</p>
-            <div class="contact-container">
-
-                <form class="contact-form" action="/contact" method="post">
-                    <input type="text" name="name" placeholder="Full Name" required>
-                    <input type="email" name="email" placeholder="Email Address" required>
-                    <input type="text" name="subject" placeholder="Subject" required>
-                    <textarea name="message" placeholder="Message Here..." required></textarea>
-                    <button class="btn" type="submit">Send</button>
-                  </form>
-                  
-                </div>
-                </section>
-    </header>
-    <script src="script.js"></script>
-
+        <div class="profile-float"><img src="/images/myPic.jpg" alt="" width="72" height="72"><div><strong>Anmol Sharma</strong><small>Full Stack Developer</small></div><span>✳</span></div>
+        <div class="tech-float"><span class="ruby-gem">◆</span><span>Rails-first.<br><strong>Full-stack by design.</strong></span></div>
+      </div>
+    </section>
+    <section class="metrics wrap" aria-label="Experience at a glance"><div><strong>2+ years</strong><span>Professional experience</span></div><div><strong>Rails + JS</strong><span>Primary development stack</span></div><div><strong>2,100+</strong><span>Articles supported by NDR</span></div><div><strong>SaaS &amp; CRM</strong><span>Production client applications</span></div></section>
+    <section class="section wrap" id="portfolio">
+      <div class="section-head"><div><p class="section-kicker">01 / SELECTED WORK</p><h2>Real projects.<br><span>Real problems solved.</span></h2></div><p>From production SaaS and CRM integrations to my own news platform, here's a closer look at what I've built.</p></div>
+      <div class="filter-row" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="professional" aria-pressed="false">Professional</button><button class="filter" data-filter="independent" aria-pressed="false">Independent</button></div>
+      <div class="project-grid" id="projects">
+        <article class="project featured" data-category="professional">
+          <div class="project-art coach-art" aria-hidden="true"><div class="mini-sidebar"><i></i><i></i><i></i><i></i></div><div class="mini-dashboard"><div class="mini-top"><span>COACHING WORKSPACE</span><b>01</b></div><div class="mini-stats"><div><small>PROGRAMS</small><strong>Plan</strong></div><div><small>SESSIONS</small><strong>Build</strong></div><div><small>CLIENTS</small><strong>Sync</strong></div></div><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="concept-tag">Illustrative interface</span></div>
+          <div class="project-content"><span class="tag accent-tag">PROFESSIONAL · SAAS</span><h3>CoachVantage</h3><p>Built Rails backend modules and GraphQL data flows for coaching program and curriculum workflows. Worked on frontend/backend synchronization, integrations and production support.</p><div class="stack"><span>Ruby on Rails</span><span>Vue.js</span><span>Hasura</span><span>PostgreSQL</span></div></div>
+        </article>
+        <article class="project featured" data-category="independent"><div class="project-art image-art"><img src="/images/ndr.png" width="1888" height="863" loading="lazy" alt="News Day Rajasthan website interface"></div><div class="project-content"><span class="tag">INDEPENDENT · PUBLISHING</span><h3>News Day Rajasthan</h3><p>Designed and maintain a live news portal with editorial approvals, role-based access, image uploads, advertisement management, and an archive of over 2,100 articles.</p><div class="stack"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span></div><a class="project-link" href="https://www.newsdayrajasthan.in/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></div></article>
+        <article class="project" data-category="professional"><div class="project-art integration-art" aria-hidden="true"><div class="node-pill">Salesforce<br><b>CRM</b></div><div class="flow">⇄<small>API</small></div><div class="node-pill">External<br><b>Website</b></div></div><div class="project-content"><span class="tag">PROFESSIONAL · CRM</span><h3>Real-estate CRM</h3><p>Built property-listing data structures and two-way data exchange between a Salesforce CRM and an external website.</p><div class="stack"><span>Apex</span><span>LWC</span><span>Salesforce API</span></div></div></article>
+        <article class="project" data-category="professional"><div class="project-art icon-art ecommerce-art" aria-hidden="true"><span>⌘</span><div><strong>Catalog</strong><i></i><i></i><i></i></div><div><strong>Orders</strong><i></i><i></i><i></i></div></div><div class="project-content"><span class="tag">PROFESSIONAL · E-COMMERCE</span><h3>Agxcel</h3><p>Developed catalog, order and inventory administration and customer-specific pricing workflows.</p><div class="stack"><span>Ruby on Rails</span><span>PostgreSQL</span></div></div></article>
+        <article class="project" data-category="professional"><div class="project-art cms-art" aria-hidden="true"><div class="cms-block"><i></i><i></i><i></i><div></div></div><div class="cms-block alternate"><div></div><i></i><i></i></div></div><div class="project-content"><span class="tag">PROFESSIONAL · CMS</span><h3>Maglev CMS</h3><p>Created reusable content blocks and role-based editing tools for non-technical website editors.</p><div class="stack"><span>Ruby on Rails</span><span>PostgreSQL</span><span>CMS</span></div></div></article>
+        <article class="project" data-category="independent"><div class="project-art image-art"><img src="/images/shreeEvents.png" width="1892" height="824" loading="lazy" alt="Shree Event Management website interface"></div><div class="project-content"><span class="tag">INDEPENDENT · WEBSITE</span><h3>Shree Event Management</h3><p>Responsive service website with event showcases, testimonials and contact information.</p><div class="stack"><span>React</span><span>Responsive UI</span></div><a class="project-link" href="https://shree-event.netlify.app/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></div></article>
+      </div>
+    </section>
+    <section class="section wrap" id="experience"><div class="section-head"><div><p class="section-kicker">02 / EXPERIENCE</p><h2>My journey.</h2></div><p>Hands-on engineering across production applications and client projects.</p></div><div class="timeline"><article class="timeline-item"><div class="timeline-time"><span>2024 — PRESENT</span><span>Jodhpur, India</span></div><div><div class="role-title"><h3>Full Stack Developer</h3><span class="badge">Current</span></div><h4>InitCoders</h4><p>Developing backend modules, API integrations, and frontend workflows for SaaS, e-commerce, CMS and CRM applications. Supporting delivery, quality assurance and production troubleshooting.</p><ul><li>Rails / Vue / PostgreSQL and GraphQL integrations</li><li>Salesforce Apex, LWC and external data exchange</li><li>Git, Docker, CI/CD and production support</li></ul></div></article><article class="timeline-item"><div class="timeline-time"><span>MAY — JUN 2024</span><span>Internship</span></div><div><h3>React Developer Intern</h3><h4>Afame Technology</h4><p>Worked with React.js on web development and practical frontend projects.</p></div></article><article class="timeline-item"><div class="timeline-time"><span>2019 — 2023</span><span>Jodhpur, India</span></div><div><h3>B.Tech, Machine Learning & Computing</h3><h4>JIET</h4><p>Graduated with a CGPA of 7.6/10.</p></div></article></div></section>
+    <section class="section wrap" id="skills"><div class="section-head"><div><p class="section-kicker">03 / TECH STACK</p><h2>Tools I build with.</h2></div><p>Rails first, with a broad full-stack toolkit for the right problem.</p></div><div class="skills-grid"><article><span class="skill-icon">◆</span><h3>Backend</h3><div class="stack"><span>Ruby on Rails</span><span>Ruby</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>GraphQL</span></div></article><article><span class="skill-icon">⌘</span><h3>Frontend</h3><div class="stack"><span>Vue.js</span><span>React.js</span><span>Next.js</span><span>JavaScript</span><span>TypeScript</span><span>Tailwind CSS</span></div></article><article><span class="skill-icon">▤</span><h3>Data & CRM</h3><div class="stack"><span>PostgreSQL</span><span>MongoDB</span><span>Hasura</span><span>Salesforce</span><span>Apex</span><span>LWC</span></div></article><article><span class="skill-icon">⌁</span><h3>DevOps</h3><div class="stack"><span>Git</span><span>Docker</span><span>CI/CD</span><span>Linux</span><span>Nginx</span><span>Vercel</span></div></article></div></section>
+    <section class="section wrap" id="services"><div class="section-head"><div><p class="section-kicker">04 / HOW I WORK</p><h2>From idea to delivery.</h2></div><p>I care about clear requirements, dependable backend logic and accessible interfaces.</p></div><div class="services-grid"><div><span>01</span><h3>Understand</h3><p>Translate requirements into a workflow that is easy to use and maintain.</p></div><div><span>02</span><h3>Build</h3><p>Develop the right data models, APIs and frontend components for the feature.</p></div><div><span>03</span><h3>Improve</h3><p>Test, investigate issues and iterate with production reliability in mind.</p></div></div></section>
+    <section class="section wrap contact-section" id="contact"><div class="contact-copy"><p class="section-kicker">05 / CONTACT</p><h2>Let's build<br><span>something useful.</span></h2><p>Have a project or a full stack / Rails opportunity in mind? I'd love to hear from you.</p><a class="email-link" href="mailto:2704anmolsharma@gmail.com">2704anmolsharma@gmail.com ↗</a><div class="hero-links"><a href="https://github.com/anmolsharma2704" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/anmolsharma2704/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><form class="contact-form" action="/contact" method="post"><label for="name">Name</label><input id="name" name="name" placeholder="Your name" required maxlength="100" autocomplete="name"><label for="email">Email</label><input id="email" type="email" name="email" placeholder="your@email.com" required maxlength="254" autocomplete="email"><label for="subject">Subject</label><input id="subject" name="subject" placeholder="What are you working on?" required maxlength="150"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell me about your opportunity or project..." required maxlength="5000" rows="4"></textarea><button class="btn btn-primary" type="submit">Send message <span aria-hidden="true">↗</span></button><p id="form-status" class="form-status" role="status" aria-live="polite"></p></form></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><a class="brand" href="#top"><span class="brand-mark">A<span>.</span></span><span>techie<span class="brand-accent">anmol</span></span></a><span>© <span id="year">2026</span> Anmol Sharma. Built with curiosity.</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
