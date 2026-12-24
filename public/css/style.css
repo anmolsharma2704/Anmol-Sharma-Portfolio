@@ -127,3 +127,24 @@ html[data-theme="light"] .badge{color:#216e3f}
 @media(max-width:490px){.project-grid{grid-template-columns:1fr}.project-art,.featured .project-art{height:190px}.project-content{padding:20px}.skills-grid{grid-template-columns:1fr}.nav-controls{gap:5px}.utility{padding:7px 8px}.icon-button{width:32px}.hero-actions .btn{flex:1}.hero-links{gap:16px}.mini-sidebar{width:17%}.hero-visual{min-height:292px}.terminal-body{font-size:11px}.contact-section{padding-bottom:45px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}html[data-motion="off"]{scroll-behavior:auto}html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="off"] *::after{animation:none!important;transition:none!important}html[data-motion="off"] .terminal{transform:none}
 html:not([data-motion]) .menu-toggle,html:not([data-motion]) .nav-controls{display:none}@media(max-width:760px){html:not([data-motion]) .site-nav{display:flex;position:static;flex-direction:row;overflow:auto;border:0;padding:0}html:not([data-motion]) .nav-row{height:auto;flex-wrap:wrap;padding-block:10px}}html[data-motion="on"] .hero-content{animation:appear .65s both}html[data-motion="on"] .hero-visual{animation:appear .8s .08s both}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+/* Project previews: consistent 16:9 artwork, original public product references,
+   and clearly labeled workflow diagrams for non-public client interfaces. */
+.project-art.brand-preview,.project-art.private-preview,.featured .project-art.brand-preview,.featured .project-art.private-preview{height:auto;aspect-ratio:16/9;min-height:0;padding:0;background:#23222d}
+.brand-preview>img{width:100%;height:100%;display:block;object-fit:contain}
+.private-preview{flex-direction:column;justify-content:space-between;padding:21px!important;gap:12px;color:#f8f8fb}
+.private-crm{background:radial-gradient(ellipse at top right,#315d83,#142b45 60%)!important}
+.private-commerce{background:radial-gradient(ellipse at top right,#7a4d33,#322239 60%)!important}
+.preview-label{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#ddd9ef;font-weight:800;font-size:10px;letter-spacing:.13em}
+.preview-label>span{letter-spacing:.05em;border:1px solid #fff5;border-radius:20px;padding:4px 8px;font-size:9px}
+.integration-diagram,.commerce-diagram{width:100%;display:flex;align-items:center;justify-content:space-between;gap:9px}
+.diagram-system,.commerce-stage{background:#ffffffe0;color:#183347;box-shadow:0 10px 20px #1113;border:1px solid #fff3;padding:16px 12px;border-radius:12px;flex:1;min-width:0;text-align:left;display:flex;flex-direction:column;gap:6px}
+.diagram-system strong,.commerce-stage strong{font-size:clamp(12px,1.35vw,17px);letter-spacing:-.03em;line-height:1.25}
+.diagram-system small,.commerce-stage small{font-size:11px;color:#465a72;line-height:1.4}
+.system-icon{display:grid;place-items:center;background:#d9efff;color:#176097;font-size:18px;font-weight:900;border-radius:8px;width:31px;height:31px;margin-bottom:3px}
+.system-icon.browser-icon{background:#e5e7fa;color:#5a63a5}
+.diagram-bridge{display:flex;flex-direction:column;align-items:center;color:#aee4ff;text-align:center;flex-shrink:0}
+.diagram-bridge strong{font-size:35px;line-height:1}.diagram-bridge span{font-size:10px;font-weight:800;letter-spacing:.08em}.diagram-bridge small{font-size:9px;color:#b7c7db}
+.commerce-stage{background:#fff3e5;color:#583b3b;gap:6px;padding:15px 11px}.commerce-stage span{font-size:11px;font-weight:900;color:#96633f}.commerce-stage small{color:#735a60}.commerce-diagram>b{color:#ffd3ad;font-size:21px;flex-shrink:0}
+.visual-caption{align-self:flex-end;color:#f1e9edcc;font-size:10px;line-height:1.25}
+@media(max-width:760px){.private-preview{padding:14px!important;gap:6px}.diagram-system,.commerce-stage{padding:10px 8px;gap:4px}.diagram-system strong,.commerce-stage strong{font-size:12px}.diagram-system small,.commerce-stage small{font-size:10px}.system-icon{width:25px;height:25px;font-size:15px}.preview-label{font-size:8px;letter-spacing:.06em}.preview-label>span{font-size:8px;padding:3px 6px}.visual-caption{font-size:9px}.diagram-bridge strong{font-size:26px}.diagram-bridge small{font-size:8px}.commerce-diagram{gap:5px}.commerce-diagram>b{font-size:16px}}
