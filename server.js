@@ -36,7 +36,7 @@ app.post('/contact', (req, res) => {
 
   const mailOptions = {
     from: email,
-    to: process.env.SMPT_SENT_MAIL_TO, // Your email to receive the responses
+    to: 'anmolsharma1441@gmail.com', // Updated portfolio contact inbox
     subject: `Portfolio New contact form submission: ${subject}`,
     text: `You have received a new message from ${name} (${email}):\n\n${message}`,
   };
