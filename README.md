@@ -4,7 +4,7 @@ A Rails-first full stack developer portfolio featuring professional SaaS and CRM
 
 ## Features
 
-- Responsive, single-page portfolio with accessible anchor navigation
+- Responsive portfolio homepage and crawlable project case studies with accessible navigation
 - Selected work with professional and independent project filters
 - Dark/light theme and optional motion controls, remembered locally
 - Animated Ruby code illustration, responsive layout, and reduced-motion support
@@ -33,7 +33,7 @@ Keep these credentials in local environment variables or your deployment provide
 
 - The canonical production URL is configured as `https://anmol-sharma.vercel.app/`.
 - The homepage exposes server-readable title, description, Open Graph/Twitter Card, and Schema.org WebSite, ProfilePage and Person data.
-- `/robots.txt` and `/sitemap.xml` exist at the site root. The sitemap lists only the canonical homepage.
+- `/robots.txt` and `/sitemap.xml` exist at the site root. The sitemap lists the canonical homepage and the two crawlable project case-study URLs. Each case study has a distinct title, description, canonical URL and breadcrumb structured data.
 - Vercel previews are marked noindex; `/index.html` redirects to `/`, and the contact success page is noindex.
 - If the production domain changes, update the canonical, social image URLs, JSON-LD identifiers, robots.txt and sitemap together. After production deployment, verify ownership in Google Search Console, submit the sitemap and use URL Inspection for the homepage. Search engine indexing and rankings are not guaranteed.
 

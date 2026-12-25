@@ -22,6 +22,18 @@ app.use((req, res, next) => {
 // Consolidate the legacy index.html URL with the canonical homepage.
 app.get('/index.html', (req, res) => res.redirect(301, '/'));
 
+// Canonical case-study paths; avoid separate .html and trailing-slash copies.
+app.get('/work/coachvantage.html', (req, res) => res.redirect(301, '/work/coachvantage'));
+app.get('/work/news-day-rajasthan.html', (req, res) => res.redirect(301, '/work/news-day-rajasthan'));
+app.get('/work/coachvantage', (req, res) => {
+  if (req.path !== '/work/coachvantage') return res.redirect(301, '/work/coachvantage');
+  res.sendFile(path.join(__dirname, 'public', 'work', 'coachvantage.html'));
+});
+app.get('/work/news-day-rajasthan', (req, res) => {
+  if (req.path !== '/work/news-day-rajasthan') return res.redirect(301, '/work/news-day-rajasthan');
+  res.sendFile(path.join(__dirname, 'public', 'work', 'news-day-rajasthan.html'));
+});
+
 // Serve static files
 app.use(express.static(path.join(__dirname, 'public')));
 
