@@ -100,7 +100,7 @@
       if (!response.ok || responsePath !== '/success') throw new Error('not confirmed');
       form.reset(); status.textContent = 'Message sent successfully. Thank you!';
     } catch {
-      status.textContent = 'Your message could not be sent. Please try again or email me directly.';
+      status.textContent = 'Your message could not be sent. Please try again or reach out via LinkedIn.';
     } finally { submit.disabled = false; }
   });
   document.querySelector('#year').textContent = String(new Date().getFullYear());
