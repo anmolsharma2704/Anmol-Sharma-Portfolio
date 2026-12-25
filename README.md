@@ -27,7 +27,7 @@ SMPT_MAIL=your-sender-email
 SMPT_PASSWORD=your-email-app-password
 ```
 
-Keep these credentials in local environment variables or your deployment provider's secret settings. Never commit them. The portfolio works without SMTP credentials, but sending a message requires valid settings. The contact form delivers to anmolsharma1441@gmail.com. The frontend is served from `public/`; the existing Vercel configuration routes requests through `server.js`.
+Keep these credentials in local environment variables or your deployment provider's secret settings. Never commit them. The portfolio works without SMTP credentials, but sending a message requires valid settings. The contact form delivers to the portfolio's configured recipient. The frontend is served from `public/`; the existing Vercel configuration routes requests through `server.js`.
 
 ## SEO and discovery
 
@@ -39,4 +39,4 @@ Keep these credentials in local environment variables or your deployment provide
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anmolsharma2704/) · [GitHub](https://github.com/anmolsharma2704) · [Email](mailto:anmolsharma1441@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/anmolsharma2704/) · [GitHub](https://github.com/anmolsharma2704) · [Contact form](https://anmol-sharma.vercel.app/#contact)
